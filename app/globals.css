@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  /* Setia Cafe brand colors - based on logo dark teal green */
+  --color-emerald-50: #f0f9f5;
+  --color-emerald-100: #d9f0e3;
+  --color-emerald-200: #b5e1c9;
+  --color-emerald-300: #83cba6;
+  --color-emerald-400: #4faf80;
+  --color-emerald-500: #2d8f64;
+  --color-emerald-600: #1a6050;
+  --color-emerald-700: #164e42;
+  --color-emerald-800: #133f36;
+  --color-emerald-900: #0f332c;
+  --color-emerald-950: #081f1a;
+
+  --color-primary-50: #f0f9f5;
+  --color-primary-100: #d9f0e3;
+  --color-primary-200: #b5e1c9;
+  --color-primary-300: #83cba6;
+  --color-primary-400: #4faf80;
+  --color-primary-500: #2d8f64;
+  --color-primary-600: #1a6050;
+  --color-primary-700: #164e42;
+  --color-primary-800: #133f36;
+  --color-primary-900: #0f332c;
+
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-3xl: 2rem;
+}
+
+:root {
+  --background: #fdfdfd;
+  --foreground: #141414;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  color: var(--foreground);
+  background: var(--background);
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+/* Hide scrollbar for clean horizontal scrolling */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Slide up animation for detail modal */
+@keyframes slide-up {
+  from {
+    transform: translateY(100%);
+  }
+
+  to {
+    transform: translateY(0);
+  }
+}
+
+.animate-slide-up {
+  animation: slide-up 0.3s ease-out;
+}
+
+/* Fade in animation for category switching */
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.animate-fade-in {
+  animation: fade-in 0.3s ease-out;
+}
